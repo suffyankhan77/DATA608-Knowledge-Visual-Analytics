@@ -1,0 +1,8 @@
+metric,n_years,pearson_r,pearson_p,spearman_r,spearman_p,first_difference_pearson_r
+atlantic_strong_count,30,0.1057,0.57813,-0.0088,0.96333,0.2081
+atlantic_mean_peak_wind_kt,30,0.2126,0.25932,0.2611,0.1635,0.0255
+west_pacific_strong_count,30,-0.1945,0.30308,-0.1687,0.3729,-0.0593
+west_pacific_mean_peak_wind_kt,30,0.2531,0.17725,0.1971,0.29654,-0.009
+us_tornado_count,30,0.1078,0.57069,-0.0421,0.82522,-0.1683
+us_tornado_strong_count,30,0.0256,0.89338,-0.0497,0.79431,-0.1561
+us_tornado_strong_share,30,0.2079,0.27022,0.2514,0.18018,-0.0319

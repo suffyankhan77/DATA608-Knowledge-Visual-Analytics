@@ -181,8 +181,7 @@ cython_debug/
 .cursorindexingignore
 .Rproj.user
 
-
-# Story 5: Large raw NOAA datasets
+# Story 5: Large raw NOAA dataset
 story_05_cyclonic_storms/data/raw/ibtracs_since1980.csv
 
 # Python temporary files
