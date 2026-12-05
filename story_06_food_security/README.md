@@ -9,7 +9,7 @@ Open the project root in VS Code, select your existing data608 Python environmen
 - data/processed: merged data, correlations, provenance and evidence tables.
 - figures: 17 reproducible PNGs.
 - notebooks: executed standalone analysis.
-- presentation: editable 21-slide AI-assisted presentation draft for personal review.
+- presentation: editable 21-slide.
 - submission: matching presentation PDF and methods document.
 - sources, audience/storyline, AI disclosure: supporting documentation.
 
