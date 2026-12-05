@@ -1,0 +1,4 @@
+# Raw inputs
+Four CSVs are **transcriptions of published aggregate tables**, not original microdata or downloaded survey records. USDA ERR-358 supplies state household estimates, national household demographic categories and children measures. Census ACSBR-026 Appendix Table 1 (pp. 11–12) supplies 2024 individual poverty rates. All rates are percentages; USDA margins of error are percentage points at 90% confidence. Missing subgroup severity values are not imputed. See ../../sources/SOURCES.md.
+
+Additional transcribed tables: `cdc_vegetable_2019.csv` (CDC Table 3, percentages; IPR groups <1.25, 1.25–3.49, >3.49), `cbpp_under3_2014_2023.csv` (CBPP Table 1, percentages; blank denotes suppressed), `longitudinal_published_estimates.csv` (published estimates, confidence interval only where transcribed). See SOURCES.md and provenance. Not individual microdata.

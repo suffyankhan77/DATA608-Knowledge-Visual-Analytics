@@ -1,0 +1,5 @@
+outcome,estimate,lower,upper,unit,source
+High self-rated health at age 22,0.65,0.48,0.89,odds ratio,PMID 40339828
+Human capital,0.06,,,standard deviations,NBER w26942
+Economic self-sufficiency,0.03,,,standard deviations,NBER w26942
+Neighborhood quality,0.08,,,standard deviations,NBER w26942

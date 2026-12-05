@@ -1,0 +1,2 @@
+# Figures
+All 17 PNG files are produced by the standalone notebook. 01–10 show USDA household hardship, poverty and demographic patterns. 11–14 show CDC adult vegetable attainment by sex, age, income and an exploratory poverty association. 15 shows pooled CPS under-three household exposure. 16–17 visualize published longitudinal results. The presentation uses these evidence sources; the existing first nine images in slides were retained from the earlier version.

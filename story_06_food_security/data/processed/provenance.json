@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "usda_state_2022_2024.csv": "USDA ERR-358 Table 4; pooled 2022\u201324",
+    "usda_national_demographics_2024.csv": "USDA ERR-358 national household categories",
+    "usda_children_2024.csv": "USDA ERR-358 national child measures",
+    "acs_state_poverty_2024.csv": "Census ACSBR-026 Appendix Table 1 pp. 11\u201312, 2024 percent column; https://www2.census.gov/library/publications/2025/demo/acsbr-026.pdf",
+    "cdc_vegetable_2019.csv": "CDC MMWR 2022;71:1\u20139 Table 3, selected point estimates; https://www.cdc.gov/mmwr/volumes/71/wr/mm7101a1.htm",
+    "cbpp_under3_2014_2023.csv": "CBPP 2025 Table 1; CPS-FSS 2014\u20132023; https://www.cbpp.org/research/food-assistance/nearly-2-million-young-children-in-the-us-lived-in-food-insecure",
+    "longitudinal_published_estimates.csv": "Published estimates, PMID 40339828 and NBER w26942; not re-estimated"
+  },
+  "method": "One-to-one state join; unweighted descriptive Pearson and Spearman correlations; 50 states plus DC; different denominators and overlapping but unequal periods; not causal."
+}

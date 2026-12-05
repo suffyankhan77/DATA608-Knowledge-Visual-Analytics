@@ -1,0 +1,14 @@
+category,group,food_insecure_pct,very_low_pct,coverage
+Children,Households with children under 18,18.4,,National households
+Children,Households with children under 6,17.8,,National households
+Children,Households with no children under 18,11.9,,National households
+Sex/household composition,Female-headed no spouse,36.8,12.9,National households
+Sex/household composition,Male-headed no spouse,23.8,5.8,National households
+Sex/household composition,Women living alone,16.2,8.2,National households
+Sex/household composition,Men living alone,14.7,7.2,National households
+Age,Households with an adult age 65+,9.9,3.6,National households
+Age,Adult age 65+ living alone,11.3,4.8,National households
+Poverty ratio,Below 100% federal poverty line,39.4,17.6,National households
+Poverty ratio,Below 130% federal poverty line,38.3,16.2,National households
+Poverty ratio,Below 185% federal poverty line,32.8,13.4,National households
+Poverty ratio,At/above 185% federal poverty line,7.9,3.0,National households

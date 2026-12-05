@@ -1,0 +1,5 @@
+x,y,n,pearson_r,spearman_r
+poverty_rate_pct,food_insecure_pct,51,0.6664624204755942,0.6811955253681645
+poverty_rate_pct,very_low_pct,51,0.5839613468256442,0.613501077485688
+food_insecure_pct,very_low_pct,51,0.8708679251196191,0.8473198567994087
+poverty_rate_pct_2024,low_income_vegetable_shortfall_pct_2019,50,0.2531154898574142,0.20622792528167722
